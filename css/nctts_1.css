@@ -1,0 +1,167 @@
+@charset "utf-8";
+
+body{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 14px;
+}
+h1 {
+    font-weight: bold;
+    color: black;
+}
+#titulo {
+    width: 80%;
+    border: solid 3px;
+    text-align: center;
+    display:block;
+    margin-top: -2px;
+
+}
+a {
+    text-decoration: none;
+    color: white;
+}
+a.email {
+    color: black;
+    text-decoration: underline;
+}
+a.email:hover{
+    text-decoration: none;
+}
+
+p {
+    color: black;
+}
+p span {
+    font-weight: bolder;
+}
+
+header {
+    display:block;
+    width: 80%;
+    position: relative;
+    z-index: 1;
+}
+body {
+    display: block;
+    width: 80%;
+}
+header h1 {
+    float: left;
+}
+#menu {
+    float: right;
+}
+#menu p {
+    display: inline-block;
+}
+.button-menu {
+    background-color: blue;
+    width: 80px;
+    height: 32px;
+    font-size: 18px;
+    text-align: center;
+    padding-top: 10px;
+}
+.button-menu:hover {
+    background-color: green;
+}
+.button-menu-selected {
+    background-color: green;
+    width: 80px;
+    height: 32px;
+    font-size: 18px;
+    text-align: center;
+    padding-top: 10px;
+}
+.img-main {
+    display:inline-block;
+    position:relative;
+    z-index: 0;
+    margin-top: -30px;
+}
+#logo {
+    float: left;
+}
+#noticias {
+    float:inline-start;
+    margin-left: 50px;
+}
+#descripcion {
+    float:inline-start;
+    margin-left: 50px;
+    width: 50%;
+}
+.informacion span {
+    color: red;
+    font: size 12px;
+    font-weight:bolder;
+}
+.tabla1 {
+    margin-top: 60px;
+    width: 80%;
+    text-align: center;
+}
+.tabla1 th {
+    background-color: red;
+    color: white;
+}
+.tabla1 td{
+    border: 1px solid black;
+}
+.tabla2 {
+    margin-top: 60px;
+    width: 80%;
+    text-align: center;
+}
+.race {
+    width: 20%;
+}
+.location {
+    width: 60%;
+}
+.tabla2 th {
+    background-color: red;
+    color: white;
+}
+.tabla2 td{
+    border: 1px solid black;
+}
+.rules {
+    text-align: left;
+}
+.lista-letras {
+    list-style: upper-alpha;
+}
+li span {
+    font-weight: bolder;
+}
+footer{
+    width: 80%;
+    height: 100px;
+    background-color: black;
+    color: white;
+}
+.formulario {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+form {
+    background-color: chartreuse;
+    width: 50%;
+    border: 1px solid black;
+    margin-top: 60px;
+    text-align: center;
+}
+.politica {
+    font-size: smaller;
+}
+.subray {
+    text-decoration: underline;
+}
+button {
+    background-color: white;
+    color: black;
+    height: 30px;
+    width: 60px;
+}
